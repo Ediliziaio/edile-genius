@@ -7,7 +7,6 @@ import { Hammer, FlaskConical, HardHat, Eye, Target, ShieldCheck, Building2, Roc
 import Navbar from "@/components/sections/Navbar";
 import Footer from "@/components/sections/Footer";
 import Guarantee from "@/components/sections/Guarantee";
-import CounterStat from "@/components/custom/CounterStat";
 import AnimatedBadge from "@/components/custom/AnimatedBadge";
 
 /* ── animation variants ── */
@@ -40,7 +39,7 @@ const milestones = [
   { icon: Building2, phase: "Origine", title: "I-Profili S.r.l.", desc: "Azienda serramenti in Lombardia. Il laboratorio dove abbiamo testato ogni strumento su noi stessi.", highlight: false },
   { icon: TrendingUp, phase: "Fase 2", title: "Prima automazione interna", desc: "Ordini digitali, controllo margini, previsionale di cassa. Applicato prima su di noi, poi offerto ad altri.", highlight: false },
   { icon: Target, phase: "Fase 3", title: "Marketing Edile", desc: "Azienda marketing per il settore edile. Centinaia di imprenditori come clienti. Stessi problemi, ogni volta.", highlight: false },
-  { icon: FlaskConical, phase: "Fase 4", title: "Agenti AI vocali", desc: "Prima integrazione di agenti vocali AI nel settore serramenti in Italia. Il nostro commerciale ha smesso di rispondere a chiamate inutili.", highlight: false },
+  { icon: FlaskConical, phase: "Fase 4", title: "Agenti AI vocali", desc: "Integrazione di agenti vocali AI nei processi commerciali del settore serramenti: raccolta delle richieste e passaggio delle informazioni al referente.", highlight: false },
   { icon: Rocket, phase: "Oggi", title: "Edilizia.io", desc: "Progettiamo, sviluppiamo e integriamo sistemi AI per imprese edili, progettisti e studi tecnici, con la consulenza per introdurli nel modo giusto.", highlight: true },
 ];
 
@@ -82,8 +81,6 @@ const ChiSiamo = () => {
   const storyInView = useInView(storyRef, { once: true, margin: "-60px" });
   const timelineRef = useRef(null);
   const timelineInView = useInView(timelineRef, { once: true, margin: "-60px" });
-  const statsRef = useRef(null);
-  const statsInView = useInView(statsRef, { once: true, margin: "-60px" });
   const valuesRef = useRef(null);
   const valuesInView = useInView(valuesRef, { once: true, margin: "-60px" });
 
@@ -265,33 +262,23 @@ const ChiSiamo = () => {
         </div>
       </section>
 
-      {/* ─── Stats bar ─── */}
-      <section className="border-t border-[hsl(var(--neutral-700))] py-16 px-6" ref={statsRef}>
-        <motion.div
-          className="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 md:divide-x divide-[hsl(var(--neutral-700))]"
-          initial="hidden"
-          animate={statsInView ? "visible" : "hidden"}
-          variants={stagger}
-        >
-          <motion.div variants={fadeUp}>
-            <CounterStat value={10} suffix="+" label="Anni nel settore costruzioni" />
-          </motion.div>
-          <motion.div variants={fadeUp}>
-            <CounterStat value={500} suffix="+" label="Aziende edili seguite" />
-          </motion.div>
-          <motion.div variants={fadeUp} className="text-center">
-            <div className="text-5xl md:text-6xl font-extrabold text-primary font-display">12</div>
-            <div className="font-mono text-xs text-[hsl(var(--neutral-500))] uppercase tracking-wider mt-2">
-              Servizi AI per imprese e studi tecnici
-            </div>
-          </motion.div>
-          <motion.div variants={fadeUp} className="text-center">
-            <div className="text-5xl md:text-6xl font-extrabold text-primary font-display">~7 gg</div>
-            <div className="font-mono text-xs text-[hsl(var(--neutral-500))] uppercase tracking-wider mt-2">
-              Per il primo sistema attivo
-            </div>
-          </motion.div>
-        </motion.div>
+      <section className="border-t border-[hsl(var(--neutral-700))] py-16 px-6" aria-labelledby="metodo-progetto">
+        <div className="max-w-5xl mx-auto">
+          <h2 id="metodo-progetto" className="font-display text-3xl font-extrabold text-white">Come impostare un progetto AI per la tua impresa</h2>
+          <p className="mt-4 max-w-3xl leading-relaxed text-[hsl(var(--neutral-300))]">
+            Il punto di partenza è un processo preciso: una richiesta cliente, un preventivo,
+            un documento o un passaggio tra ufficio e cantiere. Nel confronto iniziale definiamo
+            cosa deve entrare nel sistema, chi userà il risultato e quali decisioni richiedono
+            il controllo di una persona. Il percorso va concordato sul tuo caso.
+          </p>
+          <ol className="mt-8 grid gap-8 md:grid-cols-2">
+            <li><h3 className="font-bold text-white">1. Ricostruire il lavoro attuale</h3><p className="mt-2 leading-relaxed text-[hsl(var(--neutral-300))]">Raccogli esempi di richieste, tempi e passaggi ripetuti. Individua dove si perdono informazioni e quali strumenti devono restare collegati. Un problema descritto bene permette di scegliere un primo intervento circoscritto.</p></li>
+            <li><h3 className="font-bold text-white">2. Definire dati e responsabilità</h3><p className="mt-2 leading-relaxed text-[hsl(var(--neutral-300))]">Chiarisci quali dati servono, chi può accedervi e chi verifica l’output. Per preventivi, documenti e comunicazioni al cliente, stabilisci quando il risultato deve essere approvato prima dell’utilizzo.</p></li>
+            <li><h3 className="font-bold text-white">3. Provare su un caso limitato</h3><p className="mt-2 leading-relaxed text-[hsl(var(--neutral-300))]">Il progetto pilota deve avere esempi, risultati attesi e criteri di controllo concordati. Confronta il lavoro assistito con il processo precedente, annotando anche errori ed eccezioni, senza misurare soltanto la velocità.</p></li>
+            <li><h3 className="font-bold text-white">4. Decidere come estendere il sistema</h3><p className="mt-2 leading-relaxed text-[hsl(var(--neutral-300))]">Prima dell’estensione definisci istruzioni operative, referente interno e gestione dei problemi. L’obiettivo è un flusso utilizzabile dall’impresa, con confini chiari tra automazione e decisione umana.</p></li>
+          </ol>
+          <p className="mt-8 leading-relaxed text-[hsl(var(--neutral-300))]">Per preparare il confronto puoi partire dai <a href="/servizi" className="font-semibold text-primary underline">servizi per l’edilizia</a> oppure descrivere il processo nella <a href="/#cta-finale" className="font-semibold text-primary underline">richiesta di contatto</a>. Porta un esempio concreto e l’indicazione di chi dovrà usare lo strumento.</p>
+        </div>
       </section>
 
       {/* ─── I Nostri Valori ─── */}
