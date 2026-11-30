@@ -8,6 +8,8 @@ import Footer from "@/components/sections/Footer";
 import Guarantee from "@/components/sections/Guarantee";
 import AnimatedBadge from "@/components/custom/AnimatedBadge";
 import SectorServicesGrid from "@/components/perchie/SectorServicesGrid";
+import SectorWorkflow from "@/components/perchie/SectorWorkflow";
+import { sectorWorkflows } from "@/data/sectorWorkflows";
 import RelatedServices from "@/components/custom/RelatedServices";
 import { perChiECategories } from "@/data/perChiE";
 import EditorialVisual from "@/components/custom/EditorialVisual";
@@ -25,6 +27,7 @@ const seoDescription = (text?: string) => {
 const PerChiEDetail = () => {
   const { slug } = useParams<{ slug: string }>();
   const cat = perChiECategories.find(c => c.slug === slug);
+  const workflow = slug ? sectorWorkflows[slug] : undefined;
   const visual = slug ? SECTOR_VISUALS[slug] : undefined;
 
   const seoTags = usePageSEO({
@@ -57,6 +60,7 @@ const PerChiEDetail = () => {
               { "@type": "ListItem", position: 3, name: cat.name, item: `https://edilizia.io/per-chi-e/${cat.slug}` },
             ],
           },
+          ...(workflow ? [{ "@type": "FAQPage", mainEntity: workflow.faqs.map(faq => ({ "@type": "Question", name: faq.q, acceptedAnswer: { "@type": "Answer", text: faq.a } })) }] : []),
         ]
       : undefined,
   });
@@ -80,7 +84,7 @@ const PerChiEDetail = () => {
           <AnimatedBadge>{cat.name.toUpperCase()}</AnimatedBadge>
           <motion.h1
             className="font-display text-3xl md:text-4xl lg:text-5xl font-extrabold text-foreground leading-tight mt-6 mb-6"
-            initial={{ opacity: 0, y: 20 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
           >
@@ -88,7 +92,7 @@ const PerChiEDetail = () => {
           </motion.h1>
           <motion.p
             className="text-lg md:text-xl text-muted-foreground max-w-2xl mb-8"
-            initial={{ opacity: 0, y: 12 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.15, duration: 0.5 }}
           >
@@ -96,7 +100,7 @@ const PerChiEDetail = () => {
           </motion.p>
           <motion.div
             className="space-y-3"
-            initial={{ opacity: 0, y: 16 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.3, duration: 0.5 }}
           >
@@ -127,7 +131,7 @@ const PerChiEDetail = () => {
               <motion.div
                 key={i}
                 className="bg-destructive/5 border border-destructive/20 rounded-2xl p-6"
-                initial={{ opacity: 0, y: 24 }}
+                initial={false}
                 animate={problemsInView ? { opacity: 1, y: 0 } : {}}
                 transition={{ delay: i * 0.12, duration: 0.4 }}
               >
@@ -154,7 +158,7 @@ const PerChiEDetail = () => {
               <motion.div
                 key={i}
                 className="bg-background border border-primary/20 rounded-2xl p-6 shadow-card"
-                initial={{ opacity: 0, y: 24 }}
+                initial={false}
                 animate={solutionsInView ? { opacity: 1, y: 0 } : {}}
                 transition={{ delay: i * 0.12, duration: 0.4 }}
               >
@@ -166,6 +170,8 @@ const PerChiEDetail = () => {
           </div>
         </div>
       </section>
+
+      {workflow && slug && <SectorWorkflow workflow={workflow} slug={slug} />}
 
       {/* SERVIZI AI */}
       <SectorServicesGrid sectorName={cat.name} services={cat.services} />

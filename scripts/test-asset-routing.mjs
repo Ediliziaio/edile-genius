@@ -22,7 +22,7 @@ for (const path of broken) {
   }
 }
 for (const path of ["/assets/app-real.js", "/assets/style.css", "/assets/cover.webp", "/", "/servizi", "/blog/esempio", "/login", "/app/cantieri"]) {
-  assert.equal(invokesFunction(path), false, path);
+  assert.equal(invokesFunction(path), /^\/(?:blog|per-chi-e|servizi)\/.+/.test(path), path);
   const original = new Response("Existing route", { status: 200 });
   assert.equal(await onRequest({ request: new Request(`https://edilizia.io${path}`), next: () => original }), original);
 }

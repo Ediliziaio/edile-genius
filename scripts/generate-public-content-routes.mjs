@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const urls = [...fs.readFileSync(path.join(root, 'public/sitemap.xml'), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => new URL(match[1]));
+if (urls.length < 40 || urls.some(url => url.origin !== 'https://edilizia.io')) throw new Error('Unexpected public sitemap');
+const paths = [...new Set(urls.map(url => url.pathname).filter(path => /^\/(?:per-chi-e|blog|servizi)\/.+/.test(path)))].sort();
+fs.mkdirSync(path.join(root, 'functions/_lib'), { recursive: true });
+fs.writeFileSync(path.join(root, 'functions/_lib/public-content-paths.js'), '// Generated from public/sitemap.xml; do not edit manually.\nexport const publicContentPaths = '+JSON.stringify(paths, null, 2)+';\n');
+console.log(`Public content routing: ${paths.length} canonical routes.`);

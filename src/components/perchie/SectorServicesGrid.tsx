@@ -20,7 +20,7 @@ const SectorServicesGrid = ({ sectorName, services }: Props) => {
             I Nostri Servizi AI
           </span>
           <h2 className="font-display text-3xl md:text-4xl font-extrabold text-foreground mt-2">
-            6 Strumenti AI Per {sectorName}
+            {services.length} strumenti AI per {sectorName}
           </h2>
           <p className="text-muted-foreground mt-3 max-w-2xl mx-auto">
             Ogni servizio è calibrato sulle esigenze specifiche del tuo settore. Non software generico — AI costruita per il tuo lavoro.
@@ -33,7 +33,7 @@ const SectorServicesGrid = ({ sectorName, services }: Props) => {
               <motion.div
                 key={i}
                 className="bg-background border border-border rounded-2xl p-6 hover:border-primary/40 hover:shadow-card transition-all"
-                initial={{ opacity: 0, y: 24 }}
+                initial={false}
                 animate={inView ? { opacity: 1, y: 0 } : {}}
                 transition={{ delay: i * 0.08, duration: 0.4 }}
               >

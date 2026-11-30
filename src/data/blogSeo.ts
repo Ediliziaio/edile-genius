@@ -31,9 +31,8 @@ export const BLOG_SEO: Record<string, { title: string; description: string }> = 
       "Come l'intelligenza artificiale aiuta a vendere impianti fotovoltaici: lead qualificati in automatico, preventivi rapidi e follow-up. Con caso studio.",
   },
   "ridurre-costi-operativi-impresa-edile": {
-    title: "Ridurre i Costi Operativi dell'Impresa Edile con l'AI",
-    description:
-      "5 modi concreti per ridurre i costi operativi di un'impresa edile con l'AI: chiamate perse, sopralluoghi inutili, preventivi, rapportini, assistenza.",
+    title: "Costi operativi impresa edile: guida AI 2027 | Edilizia.io",
+    description: "Come misurare tempi e costi di richieste, preventivi e rapportini, provare l’AI e valutarne il risultato. Calcoli illustrativi e controlli.",
   },
   "call-center-ai-ristrutturazioni": {
     title: "Call Center AI per Imprese di Ristrutturazione",

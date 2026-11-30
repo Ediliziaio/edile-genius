@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "include": ["/assets/*"],
+  "include": ["/assets/*", "/per-chi-e/*", "/blog/*", "/servizi/*"],
   "exclude": [
     "/assets/*.js",
     "/assets/*.css",

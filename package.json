@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite-react-ssg dev",
-    "build": "vite-react-ssg build",
+    "build": "node scripts/generate-public-content-routes.mjs && vite-react-ssg build",
     "build:spa": "vite build",
     "build:dev": "vite-react-ssg build --mode development",
     "lint": "eslint .",
