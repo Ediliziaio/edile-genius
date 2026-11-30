@@ -7,6 +7,8 @@ const publicHosts = new Set(['edilizia.io', 'www.edilizia.io']);
 export function onRequest({ request, next }) {
   const url = new URL(request.url);
   const pathname = url.pathname.replace(/\/+$/, '');
+  // Existing article covers are static files, not article slugs.
+  if (pathname.startsWith('/blog/covers/')) return next();
   if (!publicHosts.has(url.hostname) || !['GET', 'HEAD'].includes(request.method) || !/^\/(?:per-chi-e|blog|servizi)\/.+/.test(pathname)) return next();
   const prettyPath = pathname.endsWith('.html') ? pathname.slice(0, -5) : pathname;
   if (published.has(prettyPath)) return next();

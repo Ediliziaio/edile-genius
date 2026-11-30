@@ -1,10 +1,16 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { onRequest } from '../functions/[[path]].js';
 import { publicContentPaths } from '../functions/_lib/public-content-paths.js';
 
 const canonical = [...readFileSync('public/sitemap.xml', 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => new URL(match[1]).pathname).filter(path => /^\/(?:per-chi-e|blog|servizi)\/.+/.test(path));
 assert.deepEqual([...publicContentPaths].sort(), canonical.sort());
+const routes = JSON.parse(readFileSync('public/_routes.json', 'utf8'));
+assert.ok(routes.exclude.includes('/blog/covers/*'));
+for (const filename of readdirSync('public/blog/covers')) {
+  const original = new Response('Existing article image', { headers: { 'content-type': 'image/png' } });
+  assert.equal(await onRequest({ request: new Request('https://edilizia.io/blog/covers/' + filename), next: () => original }), original, filename);
+}
 for (const pathname of publicContentPaths) {
   for (const suffix of ['', '/', '.html']) {
     const original = new Response('Published content', { status: 200 });

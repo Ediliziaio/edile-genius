@@ -2,6 +2,7 @@
   "version": 1,
   "include": ["/assets/*", "/per-chi-e/*", "/blog/*", "/servizi/*"],
   "exclude": [
+    "/blog/covers/*",
     "/assets/*.js",
     "/assets/*.css",
     "/assets/*.map",
