@@ -9,6 +9,7 @@ import Guarantee from "@/components/sections/Guarantee";
 import AnimatedBadge from "@/components/custom/AnimatedBadge";
 import SectorServicesGrid from "@/components/perchie/SectorServicesGrid";
 import SectorWorkflow from "@/components/perchie/SectorWorkflow";
+import { sectorExamples } from "@/data/sectorExamples";
 import { sectorWorkflows } from "@/data/sectorWorkflows";
 import RelatedServices from "@/components/custom/RelatedServices";
 import { perChiECategories } from "@/data/perChiE";
@@ -27,6 +28,7 @@ const seoDescription = (text?: string) => {
 const PerChiEDetail = () => {
   const { slug } = useParams<{ slug: string }>();
   const cat = perChiECategories.find(c => c.slug === slug);
+  const example = slug ? sectorExamples[slug] : undefined;
   const workflow = slug ? sectorWorkflows[slug] : undefined;
   const visual = slug ? SECTOR_VISUALS[slug] : undefined;
 
@@ -172,6 +174,8 @@ const PerChiEDetail = () => {
       </section>
 
       {workflow && slug && <SectorWorkflow workflow={workflow} slug={slug} />}
+
+      {example && <section className="py-16 border-y border-neutral-200" data-sector-example={slug} aria-labelledby="sector-example-title"><div className="max-w-5xl mx-auto px-6"><p className="text-sm font-semibold text-primary-dark">Esempio operativo illustrativo</p><h2 id="sector-example-title" className="text-3xl font-bold mt-3">{example.title}</h2><p className="mt-6 leading-relaxed">{example.context}</p><h3 className="text-xl font-semibold mt-8">I documenti da mettere sul tavolo</h3><ul className="list-disc pl-6 mt-4 space-y-3">{example.documents.map(document => <li key={document}>{document}</li>)}</ul><h3 className="text-xl font-semibold mt-8">La consegna da verificare insieme</h3><p className="mt-4 leading-relaxed">{example.output}</p><h3 className="text-xl font-semibold mt-8">Dove fermare l’automazione</h3><p className="mt-4 leading-relaxed">{example.limits}</p><p className="mt-6 text-sm text-muted-foreground">Questo esempio descrive come impostare una prova: non è il resoconto di un cliente né una promessa di risultato.</p><Link to="/servizi/consulenza-ai" className="inline-block mt-6 font-semibold underline">Valutiamo un processo della tua impresa</Link></div></section>}
 
       {/* SERVIZI AI */}
       <SectorServicesGrid sectorName={cat.name} services={cat.services} />
