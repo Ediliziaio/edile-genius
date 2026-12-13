@@ -32,6 +32,9 @@ const SolutionsFAQ = () => {
 
         <motion.div initial={{ opacity: 0, y: 20 }} animate={inView ? { opacity: 1, y: 0 } : {}} transition={{ duration: 0.5 }}>
           <FaqList items={faqs} group="faq-soluzioni" itemClassName="bg-white" />
+          <a href="/garanzia" className="mt-6 inline-block font-semibold text-neutral-900 underline underline-offset-4">
+            Come funziona la garanzia di 30 giorni sui risultati
+          </a>
         </motion.div>
       </div>
     </section>
