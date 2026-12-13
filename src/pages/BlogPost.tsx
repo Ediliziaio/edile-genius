@@ -44,7 +44,7 @@ const BlogPost = () => {
             articleSection: post.category,
             keywords: post.tags.join(", "),
             inLanguage: "it-IT",
-            author: {
+            author: post.editorialAuthor ? { "@type": "Organization", name: post.editorialAuthor } : {
               "@type": "Person",
               name: "Florin Andriciuc",
               jobTitle: "Founder & CEO",
@@ -155,7 +155,7 @@ const BlogPost = () => {
               {post.category}
             </span>
             <span className="flex items-center gap-1">
-              Di <span className="font-semibold text-foreground">Florin Andriciuc</span>, Founder AEDIX
+              Di <span className="font-semibold text-foreground">{post.editorialAuthor ?? "Florin Andriciuc"}</span>{!post.editorialAuthor && ", Founder AEDIX"}
             </span>
           </div>
           <h1 className="text-3xl md:text-4xl font-display font-extrabold text-foreground leading-tight">
@@ -178,7 +178,7 @@ const BlogPost = () => {
 
         {/* Hero Image */}
         <BlogCover post={post} priority className="w-full rounded-2xl aspect-video object-cover" />
-        {post.heroVisual && <p className="mt-2 text-xs text-muted-foreground">Illustrazione generata con AI.</p>}
+        {(post.heroCaption || post.heroVisual) && <p className="mt-2 text-xs text-muted-foreground">{post.heroCaption ?? "Illustrazione generata con AI."}</p>}
         <div className="mb-10" />
 
         {/* In sintesi — answer block estraibile dagli AI (AEO) */}

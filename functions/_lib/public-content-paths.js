@@ -7,6 +7,7 @@ export const publicContentPaths = [
   "/blog/call-center-ai-ristrutturazioni",
   "/blog/computo-metrico-ai-prezzari-controlli",
   "/blog/confrontare-offerte-fornitori-ai-edilizia",
+  "/blog/confrontare-revisioni-capitolato-ai",
   "/blog/crm-edilizia-intelligenza-artificiale",
   "/blog/gestionale-edilizia-cloud-ediliziaincloud",
   "/blog/gestione-cantiere-digitale",

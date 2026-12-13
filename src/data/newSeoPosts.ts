@@ -5,7 +5,27 @@ import reports from "../content/blog/rapportini-cantiere-voce-ai.md?raw";
 import quantities from "../content/blog/computo-metrico-ai-prezzari-controlli.md?raw";
 import renders from "../content/blog/render-ai-ristrutturazione-foto-progetto.md?raw";
 
+import revisions from "../content/blog/confrontare-revisioni-capitolato-ai.md?raw";
+
 export const newSeoPosts: BlogPost[] = [
+  {
+    slug: "confrontare-revisioni-capitolato-ai",
+    title: "Capitolato con l’AI: come confrontare due revisioni senza perdere la fonte",
+    description: "Confronta due revisioni del capitolato con l’AI. Traccia pagina, quantità e unità; porta in preventivo solo le voci approvate da un tecnico.",
+    date: "2026-12-13", readTime: "10 min", category: "Guide",
+    tags: ["confronto revisioni capitolato", "AI per studi tecnici", "verifica quantità"],
+    heroImage: "https://edilizia.io/blog/covers/confrontare-revisioni-capitolato-ai.webp",
+    heroImageAlt: "Mani che confrontano due tavole tecniche sul tavolo di uno studio di progettazione",
+    heroCaption: "Immagine illustrativa generata con AI.",
+    editorialAuthor: "Redazione Edilizia.io",
+    relatedSlugs: ["computo-metrico-ai-prezzari-controlli"],
+    keyTakeaways: [
+      "Fissa l’identità delle due revisioni e conserva la pagina di origine per ogni variazione.",
+      "Separa il confronto dall’approvazione: un accessorio ambiguo resta fuori dal preventivo.",
+      "Con due revisioni sintetiche, verifica 12 → 10 unità, finitura invariata e maniglia da chiarire.",
+    ],
+    sections: sections(revisions),
+  },
   {
     slug: "computo-metrico-ai-prezzari-controlli",
     title: "Computo metrico con AI: quantità, prezzari e controlli del tecnico",

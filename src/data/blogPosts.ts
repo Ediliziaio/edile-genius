@@ -44,6 +44,8 @@ export interface BlogPost {
   tags: string[];
   heroImage: string;
   heroImageAlt: string;
+  heroCaption?: string;
+  editorialAuthor?: string;
   heroVisual?: SiteVisual;
   /** Optional editorial reading path; automatic ranking fills any remaining places. */
   relatedSlugs?: string[];
