@@ -3,7 +3,12 @@ import type { BlogPost, BlogSection } from "@/data/blogPosts";
 export function markdownSections(markdown: string): BlogSection[] {
   return markdown.trim().split(/^## /m).filter(Boolean).map((part) => {
     const newline = part.indexOf("\n");
-    return { heading: part.slice(0, newline).trim(), content: part.slice(newline + 1).trim() };
+    const heading = part.slice(0, newline).trim();
+    const content = part.slice(newline + 1).trim();
+    // Optional editorial figure at the start of a section. Only local blog assets.
+    const visual = content.match(/^!\[([^\]\n]+)\]\((\/blog\/covers\/[a-z0-9._-]+)\)\n_(.+)_\n\n/i);
+    if (!visual) return { heading, content };
+    return { heading, content: content.slice(visual[0].length), image: visual[2], imageAlt: visual[1], imageCaption: visual[3] };
   });
 }
 

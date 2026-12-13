@@ -24,6 +24,7 @@ export interface BlogSection {
   type?: "text" | "stats" | "comparison" | "example";
   image?: string;
   imageAlt?: string;
+  imageCaption?: string;
   stats?: BlogStat[];
   callout?: string;
 }
