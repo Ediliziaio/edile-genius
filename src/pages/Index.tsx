@@ -30,7 +30,7 @@ const Footer = lazy(() => import("@/components/sections/Footer"));
 const Index = () => {
   const seoTags = usePageSEO({
     title: "Edilizia.io — Intelligenza Artificiale per Imprese Edili e Progettisti",
-    description: "Sistemi AI per imprese edili, architetti, ingegneri e geometri: automazione, preventivi, render, gare d'appalto, cantiere e consulenza. Attivi in circa 7 giorni.",
+    description: "AI per l’edilizia applicata a computi, preventivi, render e acquisti. Scopri cosa affidare al software e quali controlli tenere in mano al tecnico.",
     canonical: "/",
     jsonLd: [
       {
@@ -74,7 +74,12 @@ const Index = () => {
           <WhyUs />
           <WhyDifferent />
           <Guarantee />
-          <HomeFAQ />
+          <section className="mx-auto max-w-3xl px-6 py-10" aria-labelledby="esempio-operativo">
+              <h2 id="esempio-operativo" className="text-2xl font-bold leading-tight">Come usare l’AI per confrontare due preventivi edili</h2>
+              <p className="my-4 leading-relaxed">Una ditta offre 85 m² di pavimento a 42 €/m², posa compresa. Una seconda propone 35 €/m² per la sola fornitura. Se la posa costa altri 12 €/m², il secondo preventivo arriva a 3.995 €, contro 3.570 € del primo. La differenza a parità di superficie è di 425 €.</p><p className="my-4 leading-relaxed">Per ripetere il confronto chiedi all’AI una tabella con quantità, unità di misura, inclusioni e pagina del documento. Fai lasciare vuota ogni voce assente. Prima di scegliere, verifica con il tecnico se trasporto, sfrido e preparazione del fondo sono compresi in entrambe le offerte.</p>
+              <a className="font-semibold underline underline-offset-4" href="/servizi/preventivazione-ai">Esplora la preventivazione con AI</a>
+            </section>
+            <HomeFAQ />
           <FinalCTA />
         </Suspense>
       </main>
