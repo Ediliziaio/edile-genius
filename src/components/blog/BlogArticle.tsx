@@ -1,6 +1,6 @@
 import type { BlogSection } from "@/data/blogPosts";
 import { TrendingUp, Lightbulb } from "lucide-react";
-import DOMPurify from "dompurify";
+import BlogInline from "./BlogInline";
 
 interface BlogArticleProps {
   sections: BlogSection[];
@@ -27,51 +27,35 @@ const CalloutBox = ({ text }: { text: string }) => (
   </div>
 );
 
-const RenderParagraph = ({ html }: { html: string }) => {
-  const rawHtml = html
-    .replace(/\*\*(.*?)\*\*/g, "<strong class='text-foreground font-semibold'>$1</strong>")
-    .replace(/\n/g, "<br/>");
-
-  // Sanitize to prevent XSS. DOMPurify richiede il DOM del browser: durante il
-  // prerender SSG (Node) non è disponibile, quindi usiamo il raw — il contenuto
-  // blog è statico e fidato (src/data/blogPosts.ts, non input utente) e sul
-  // client viene comunque sanificato all'idratazione.
-  const cleanHtml =
-    typeof window !== "undefined"
-      ? DOMPurify.sanitize(rawHtml, {
-          ALLOWED_TAGS: ["strong", "em", "br", "a"],
-          ALLOWED_ATTR: ["href", "class", "target", "rel"],
-        })
-      : rawHtml;
-
-  return (
-    <p
-      className="text-muted-foreground leading-relaxed mb-4 text-[15px]"
-      dangerouslySetInnerHTML={{ __html: cleanHtml }}
-    />
-  );
-};
+const RenderParagraph = ({ text }: { text: string }) => (
+  <p className="text-muted-foreground text-base leading-[1.8]">
+    <BlogInline text={text} />
+  </p>
+);
 
 const BlogArticle = ({ sections }: BlogArticleProps) => (
-  <div className="space-y-10">
+  <div className="mx-auto max-w-[68ch] space-y-14">
     {sections.map((s, i) => (
-      <section key={i} id={`section-${i}`}>
-        <h2 className="text-xl md:text-2xl font-bold text-foreground mb-4">{s.heading}</h2>
+      <section key={i} id={`section-${i}`} className="scroll-mt-24">
+        <h2 className="text-xl md:text-2xl font-bold text-foreground mb-5">{s.heading}</h2>
 
         {/* Section image */}
         {s.image && (
-          <img
-            src={s.image}
-            alt={s.imageAlt || s.heading}
-            loading="lazy"
-            className="w-full rounded-xl mb-6 aspect-video object-cover"
-          />
+          <figure className="my-7">
+            <img
+              src={s.image}
+              alt={s.imageAlt || s.heading}
+              loading="lazy"
+              className="mx-auto block h-auto w-full max-w-[640px] rounded-xl"
+            />
+            {s.imageCaption && <figcaption className="mt-3 text-center text-sm text-muted-foreground">{s.imageCaption}</figcaption>}
+          </figure>
         )}
 
         {/* Content paragraphs */}
-        <div className="prose prose-neutral max-w-none">
-          {s.content.split("\n\n").map((p, j) => (
-            <RenderParagraph key={j} html={p} />
+        <div className="space-y-5">
+          {s.content.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean).map((p, j) => (
+            <RenderParagraph key={j} text={p} />
           ))}
         </div>
 

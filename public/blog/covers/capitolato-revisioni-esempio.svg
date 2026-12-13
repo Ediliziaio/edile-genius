@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="408" viewBox="0 0 640 408" role="img" aria-labelledby="titolo">
+  <title id="titolo">Esempio didattico: confronto tra revisione A e revisione B</title>
+  <rect width="640" height="408" rx="24" fill="#eef5f1"/>
+  <g font-family="system-ui,sans-serif" fill="#152f28">
+    <text x="34" y="52" font-weight="750" font-size="31">Dalla revisione A alla B</text>
+    <g font-size="26">
+      <rect x="34" y="76" width="572" height="88" rx="12" fill="#fff"/>
+      <text x="55" y="114" font-weight="700">P-01 · Quantità</text>
+      <text x="55" y="145">12 → 10 unità</text>
+      <rect x="34" y="174" width="572" height="88" rx="12" fill="#fff"/>
+      <text x="55" y="212" font-weight="700">ACC-01 · Maniglia</text>
+      <text x="55" y="243">Da chiarire, non riportare</text>
+      <rect x="34" y="272" width="572" height="88" rx="12" fill="#fff"/>
+      <text x="55" y="310" font-weight="700">FIN-01 · Finitura</text>
+      <text x="55" y="341">Invariata</text>
+    </g>
+    <text x="34" y="391" font-size="20" fill="#355b4f">Esempio fittizio</text>
+  </g>
+</svg>
