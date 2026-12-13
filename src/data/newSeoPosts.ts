@@ -17,7 +17,6 @@ export const newSeoPosts: BlogPost[] = [
     heroImage: "https://edilizia.io/blog/covers/confrontare-revisioni-capitolato-ai.webp",
     heroImageAlt: "Mani che confrontano due tavole tecniche sul tavolo di uno studio di progettazione",
     heroCaption: "Immagine illustrativa generata con AI.",
-    editorialAuthor: "Redazione Edilizia.io",
     relatedSlugs: ["computo-metrico-ai-prezzari-controlli"],
     keyTakeaways: [
       "Fissa l’identità delle due revisioni e conserva la pagina di origine per ogni variazione.",
