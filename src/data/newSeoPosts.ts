@@ -7,7 +7,35 @@ import renders from "../content/blog/render-ai-ristrutturazione-foto-progetto.md
 
 import revisions from "../content/blog/confrontare-revisioni-capitolato-ai.md?raw";
 
+import ddt from "../content/blog/ocr-ddt-cantiere-controlli.md?raw";
+
 export const newSeoPosts: BlogPost[] = [
+  {
+    "slug": "ocr-ddt-cantiere-controlli",
+    "title": "OCR per i DDT di cantiere: sei prove prima di automatizzare",
+    "description": "Testa l’OCR sui DDT di cantiere con sei documenti fittizi. Verifica quantità, unità e commessa e separa le bozze dai movimenti di magazzino.",
+    "date": "2026-12-14",
+    "readTime": "10 min",
+    "category": "Operativo",
+    "tags": [
+      "OCR DDT cantiere",
+      "documenti di trasporto",
+      "controllo estrazione AI"
+    ],
+    "heroImage": "https://edilizia.io/blog/covers/ocr-ddt-cantiere-controlli.webp",
+    "heroImageAlt": "Documento di trasporto illustrativo accanto a imballaggi e metro su un banco di cantiere",
+    "heroCaption": "Immagine illustrativa generata con AI.",
+    "relatedSlugs": [
+      "confrontare-revisioni-capitolato-ai",
+      "confrontare-offerte-fornitori-ai-edilizia"
+    ],
+    "keyTakeaways": [
+      "Verifica lettura, significato del campo e commessa come tre passaggi separati.",
+      "Se il civico non distingue due cantieri, lascia l’assegnazione in sospeso.",
+      "Misura errori, eccezioni e tempo di controllo senza registrare movimenti reali nel pilota."
+    ],
+    "sections": sections(ddt),
+  },
   {
     slug: "confrontare-revisioni-capitolato-ai",
     title: "Capitolato con l’AI: come confrontare due revisioni senza perdere la fonte",
