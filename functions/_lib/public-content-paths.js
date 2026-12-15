@@ -2,6 +2,7 @@
 export const publicContentPaths = [
   "/blog/agenti-vocali-ai-edilizia",
   "/blog/ai-fotovoltaico-vendite",
+  "/blog/archiviare-foto-cantiere-ai",
   "/blog/automazione-preventivi-edilizia",
   "/blog/bonus-edilizi-ai-gestione",
   "/blog/call-center-ai-ristrutturazioni",

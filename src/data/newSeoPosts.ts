@@ -9,7 +9,35 @@ import revisions from "../content/blog/confrontare-revisioni-capitolato-ai.md?ra
 
 import ddt from "../content/blog/ocr-ddt-cantiere-controlli.md?raw";
 
+import photos from "../content/blog/archiviare-foto-cantiere-ai.md?raw";
+
 export const newSeoPosts: BlogPost[] = [
+  {
+    "slug": "archiviare-foto-cantiere-ai",
+    "title": "Foto di cantiere con l’AI: come archiviarle senza perdere il contesto",
+    "description": "Prova un archivio di foto di cantiere con l’AI: verifica commessa, posizione e didascalia, conserva gli originali e misura il tempo di ricerca.",
+    "date": "2026-12-15",
+    "readTime": "10 min",
+    "category": "Operativo",
+    "tags": [
+      "foto di cantiere",
+      "archivio fotografico AI",
+      "documentazione di commessa"
+    ],
+    "heroImage": "https://edilizia.io/blog/covers/archiviare-foto-cantiere-ai.webp",
+    "heroImageAlt": "Una mano guantata fotografa una parete in ristrutturazione con uno smartphone.",
+    "heroCaption": "Immagine illustrativa generata con AI.",
+    "relatedSlugs": [
+      "rapportini-cantiere-voce-ai",
+      "ocr-ddt-cantiere-controlli"
+    ],
+    "keyTakeaways": [
+      "Usa l’AI per didascalie e categorie, non per assegnare d’ufficio immagini dubbie a un cantiere.",
+      "Distingui i dettagli visibili da quelli verificati e conserva lo scatto originale.",
+      "Misura il tempo fino alla foto corretta e gli errori di contesto, non la quantità di tag."
+    ],
+    "sections": sections(photos)
+  },
   {
     "slug": "ocr-ddt-cantiere-controlli",
     "title": "OCR per i DDT di cantiere: sei prove prima di automatizzare",
