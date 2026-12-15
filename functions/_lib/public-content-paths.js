@@ -1,5 +1,6 @@
 // Generated from public/sitemap.xml; do not edit manually.
 export const publicContentPaths = [
+  "/blog/agente-vocale-ai-conferma-sopralluogo",
   "/blog/agenti-vocali-ai-edilizia",
   "/blog/ai-fotovoltaico-vendite",
   "/blog/archiviare-foto-cantiere-ai",

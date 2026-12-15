@@ -11,7 +11,35 @@ import ddt from "../content/blog/ocr-ddt-cantiere-controlli.md?raw";
 
 import photos from "../content/blog/archiviare-foto-cantiere-ai.md?raw";
 
+import booking from "../content/blog/agente-vocale-ai-conferma-sopralluogo.md?raw";
+
 export const newSeoPosts: BlogPost[] = [
+  {
+    "slug": "agente-vocale-ai-conferma-sopralluogo",
+    "title": "Agente vocale AI: come verificare che il sopralluogo sia davvero fissato",
+    "description": "Un test in 12 chiamate per distinguere richiesta, disponibilità e conferma del sopralluogo. Prova doppie richieste, ritardi e passaggio all’ufficio.",
+    "date": "2026-12-15",
+    "readTime": "10 min",
+    "category": "Vocale",
+    "tags": [
+      "agente vocale AI",
+      "conferma sopralluogo",
+      "calendario sopralluoghi"
+    ],
+    "heroImage": "https://edilizia.io/blog/covers/agente-vocale-ai-conferma-sopralluogo.webp",
+    "heroImageAlt": "Telefono e agenda aperta su una scrivania con un metro e una planimetria.",
+    "heroCaption": "Immagine illustrativa generata con IA.",
+    "relatedSlugs": [
+      "agenti-vocali-ai-edilizia",
+      "sopralluoghi-virtuali-ai"
+    ],
+    "keyTakeaways": [
+      "La richiesta, la disponibilità e la conferma non sono la stessa cosa.",
+      "Prova due telefonate sulla stessa fascia: deve essere confermato un solo impegno.",
+      "Se l’esito di salvataggio non è noto, comunica che la conferma è ancora in verifica."
+    ],
+    "sections": sections(booking)
+  },
   {
     "slug": "archiviare-foto-cantiere-ai",
     "title": "Foto di cantiere con l’AI: come archiviarle senza perdere il contesto",
