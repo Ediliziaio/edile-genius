@@ -21,6 +21,8 @@ export const RELATED: Record<string, string[]> = {
   "cartongessisti-finiture": ["render-ai", "marketing-e-vendite-ai", "preventivazione-ai"],
   "progettisti-studi-tecnici": ["ai-per-progettisti", "gare-e-appalti-ai", "render-ai"],
   // Blog
+  "ocr-ddt-cantiere-controlli": ["cantiere-e-acquisti-ai", "automazione-ai", "controllo-e-analisi"],
+  "archiviare-foto-cantiere-ai": ["cantiere-e-acquisti-ai", "automazione-ai", "progettazione-sistemi-ai"],
   "computo-metrico-ai-prezzari-controlli": ["preventivazione-ai", "ai-per-progettisti", "controllo-e-analisi"],
   "render-ai-ristrutturazione-foto-progetto": ["render-ai", "ai-per-progettisti", "preventivazione-ai"],
   "confrontare-offerte-fornitori-ai-edilizia": ["cantiere-e-acquisti-ai", "preventivazione-ai", "controllo-e-analisi"],

@@ -4,6 +4,8 @@ import { SERVICE_VISUALS, SITE_VISUALS, type SiteVisual } from "@/data/siteVisua
 import EditorialVisual from "./EditorialVisual";
 
 const guides: Record<string, { slug: string; title: string; description: string; visual: SiteVisual }> = {
+  delivery: { slug: "ocr-ddt-cantiere-controlli", title: "Leggere i DDT di cantiere con l’OCR", description: "Come verificare numero, indirizzo di consegna e quantità prima di registrare il materiale in commessa.", visual: SITE_VISUALS.documents },
+  photos: { slug: "archiviare-foto-cantiere-ai", title: "Organizzare le foto di cantiere con l’AI", description: "Come ritrovare le foto di un impianto prima della chiusura della parete, anche con più cantieri aperti.", visual: SITE_VISUALS.site },
   estimates: { slug: "computo-metrico-ai-prezzari-controlli", title: "Computo metrico con AI: dati, prezzari e controlli", description: "Come preparare una bozza e verificare quantità, voci e prezzi prima di inviarla.", visual: SITE_VISUALS.estimates },
   quotes: { slug: "confrontare-offerte-fornitori-ai-edilizia", title: "Confrontare le offerte dei fornitori con l'AI", description: "Come portare le offerte sulla stessa base e leggere differenze, esclusioni e condizioni.", visual: SITE_VISUALS.documents },
   render: { slug: "render-ai-ristrutturazione-foto-progetto", title: "Render AI: dalla foto alla proposta di ristrutturazione", description: "Quali foto e indicazioni servono e cosa controllare nella proposta visiva.", visual: SITE_VISUALS.render },
@@ -11,6 +13,10 @@ const guides: Record<string, { slug: string; title: string; description: string;
 };
 
 function keysFor(pageKey: string) {
+  if (pageKey === "cantiere-e-acquisti-ai") return ["delivery", "photos"];
+  if (pageKey === "automazione-ai") return ["site", "delivery"];
+  if (["impianti-idraulici-termici", "impianti-elettrici", "cartongessisti-finiture"].includes(pageKey)) return ["photos", "estimates"];
+  if (pageKey === "imprese-edili-generali") return ["site", "delivery"];
   const visual = SERVICE_VISUALS[pageKey];
   if (pageKey.includes("render") || /serramenti|ristrutturazione|paviment|finiture/.test(pageKey)) return ["render", "estimates"];
   if (/preventiv|controllo|acquisti|fotovoltaico/.test(pageKey)) return ["estimates", "quotes"];
