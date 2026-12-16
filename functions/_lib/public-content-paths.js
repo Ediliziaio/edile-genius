@@ -11,6 +11,7 @@ export const publicContentPaths = [
   "/blog/confrontare-offerte-fornitori-ai-edilizia",
   "/blog/confrontare-revisioni-capitolato-ai",
   "/blog/crm-edilizia-intelligenza-artificiale",
+  "/blog/elenco-porte-da-ifc-verifica-ai",
   "/blog/gestionale-edilizia-cloud-ediliziaincloud",
   "/blog/gestione-cantiere-digitale",
   "/blog/intelligenza-artificiale-serramenti",

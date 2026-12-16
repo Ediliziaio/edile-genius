@@ -13,7 +13,35 @@ import photos from "../content/blog/archiviare-foto-cantiere-ai.md?raw";
 
 import booking from "../content/blog/agente-vocale-ai-conferma-sopralluogo.md?raw";
 
+import ifcDoors from "../content/blog/elenco-porte-da-ifc-verifica-ai.md?raw";
+
 export const newSeoPosts: BlogPost[] = [
+  {
+    "slug": "elenco-porte-da-ifc-verifica-ai",
+    "title": "Elenco porte da IFC: come verificare le misure con l’AI",
+    "description": "Estrai un elenco porte da IFC, riconosci le unità e distingui apertura, luce netta e misura d’ordine. Metodo e prova su quattro righe fittizie.",
+    "date": "2026-12-16",
+    "readTime": "10 min",
+    "category": "Operativo",
+    "tags": [
+      "elenco porte IFC",
+      "misure porte BIM",
+      "controlli AI edilizia"
+    ],
+    "heroImage": "https://edilizia.io/blog/covers/elenco-porte-da-ifc-verifica-ai.webp",
+    "heroImageAlt": "Modello concettuale di porte su un portatile accanto a planimetria, metro e campione di telaio.",
+    "heroCaption": "Immagine illustrativa generata con IA.",
+    "relatedSlugs": [
+      "confrontare-revisioni-capitolato-ai",
+      "computo-metrico-ai-prezzari-controlli"
+    ],
+    "keyTakeaways": [
+      "L’AI può riassumere le eccezioni: i dati IFC e le conversioni si estraggono con regole verificabili.",
+      "Tieni separati attributo di larghezza complessiva, misura ricavata dall’apertura e luce netta.",
+      "Una lista di verifica non è un ordine: preserva fonte e stato di ogni valore."
+    ],
+    "sections": sections(ifcDoors)
+  },
   {
     "slug": "agente-vocale-ai-conferma-sopralluogo",
     "title": "Agente vocale AI: come verificare che il sopralluogo sia davvero fissato",
