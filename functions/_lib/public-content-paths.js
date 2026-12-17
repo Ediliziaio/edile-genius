@@ -21,6 +21,7 @@ export const publicContentPaths = [
   "/blog/rapportini-cantiere-voce-ai",
   "/blog/render-ai-ristrutturazione-foto-progetto",
   "/blog/ridurre-costi-operativi-impresa-edile",
+  "/blog/segnalazioni-bim-bcf-ai-verifica",
   "/blog/sopralluoghi-virtuali-ai",
   "/per-chi-e/artigiani-micro-imprese",
   "/per-chi-e/cartongessisti-finiture",
