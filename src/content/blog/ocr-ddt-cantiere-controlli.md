@@ -6,6 +6,17 @@ Il riconoscimento ottico dei caratteri, o OCR, trasforma in testo i caratteri pr
 
 Una bolla può essere leggibile e comunque non essere pronta: se l’indirizzo della sede amministrativa appare più in alto di quello di consegna, il sistema potrebbe scegliere il primo senza avere letto male una sola lettera. Allo stesso modo, una strada corretta non distingue due commesse sullo stesso civico. Non chiedere al modello di scegliere quella più plausibile; chiedigli di mostrare da dove viene ciascun indizio.
 
+## Prova ripetibile con due consegne e una foto duplicata
+
+Crea tre immagini di prova. Nella prima scrivi “Fornitore Alfa, DDT 81, cantiere A, 12 scatole da 8 pezzi”. La seconda è una foto inclinata dello stesso foglio. Nella terza cambia il numero in 82 e la quantità in 4 scatole da 8 pezzi. Mantieni identici fornitore, data e cantiere.
+
+Prima di caricare le immagini, scrivi il risultato atteso. I documenti distinti sono due. Il DDT 81 vale 96 pezzi, il DDT 82 ne vale 32. Il totale atteso è 128 pezzi. La seconda immagine va collegata alla prima per il controllo del possibile duplicato.
+
+Se leggi 224 pezzi, il primo documento è stato contato due volte. Se leggi 16 pezzi, il sistema ha sommato le scatole trattandole come unità singole. Se leggi 96, verifica se l’algoritmo ha scartato anche la seconda consegna perché troppo simile alla prima.
+
+Ripeti il test cambiando soltanto il fornitore sulla seconda immagine. Un numero di DDT uguale può appartenere a due fornitori diversi. Salva il confronto tra le due prove insieme al motivo per cui l’operatore ha confermato o separato i documenti.
+
+
 ## Fissa quali campi devono essere esatti
 
 Parti da un gruppo piccolo di dati: identificativo del fornitore così come compare, numero completo del DDT, data del documento, luogo di consegna e prime due righe con descrizione, quantità e unità. Se la tua procedura usa anche il riferimento a un ordine, tienilo come campo esplicito, non come testo da cercare genericamente in fondo alla pagina.
