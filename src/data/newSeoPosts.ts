@@ -15,7 +15,35 @@ import booking from "../content/blog/agente-vocale-ai-conferma-sopralluogo.md?ra
 
 import ifcDoors from "../content/blog/elenco-porte-da-ifc-verifica-ai.md?raw";
 
+import bcfIssues from "../content/blog/segnalazioni-bim-bcf-ai-verifica.md?raw";
+
 export const newSeoPosts: BlogPost[] = [
+  {
+    "slug": "segnalazioni-bim-bcf-ai-verifica",
+    "title": "Segnalazioni BIM in BCF: come smistarle con l’AI senza chiuderle alla cieca",
+    "description": "Un metodo per verificare riferimenti e revisioni, usare l’AI per riassumere i ticket BIM e controllare quando una segnalazione BCF può essere chiusa.",
+    "date": "2026-12-17",
+    "readTime": "10 min",
+    "category": "Operativo",
+    "tags": [
+      "segnalazioni BIM",
+      "BCF AI",
+      "coordinamento BIM"
+    ],
+    "heroImage": "https://edilizia.io/blog/covers/segnalazioni-bim-bcf-ai-verifica.webp",
+    "heroImageAlt": "Un portatile con una vista concettuale di un canale vicino a una trave, accanto a una planimetria.",
+    "heroCaption": "Immagine illustrativa generata con IA.",
+    "relatedSlugs": [
+      "elenco-porte-da-ifc-verifica-ai",
+      "confrontare-revisioni-capitolato-ai"
+    ],
+    "keyTakeaways": [
+      "Collega il topic, la vista e gli oggetti alla revisione realmente verificata.",
+      "Usa l’AI per riassumere fatti e carenze, non per promuovere o chiudere ticket.",
+      "Una nota «risolto» non è una prova: controlla la richiesta originaria."
+    ],
+    "sections": sections(bcfIssues)
+  },
   {
     "slug": "elenco-porte-da-ifc-verifica-ai",
     "title": "Elenco porte da IFC: come verificare le misure con l’AI",
