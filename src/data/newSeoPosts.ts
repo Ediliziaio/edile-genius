@@ -17,7 +17,35 @@ import ifcDoors from "../content/blog/elenco-porte-da-ifc-verifica-ai.md?raw";
 
 import bcfIssues from "../content/blog/segnalazioni-bim-bcf-ai-verifica.md?raw";
 
+import finishSchedule from "../content/blog/abaco-finiture-pdf-ai-celle-verifica.md?raw";
+
 export const newSeoPosts: BlogPost[] = [
+  {
+    "slug": "abaco-finiture-pdf-ai-celle-verifica",
+    "title": "Abaco delle finiture in PDF: come estrarre e verificare le celle con l’AI",
+    "description": "Come estrarre un abaco finiture da PDF senza confondere locali e superfici: celle unite, codici mancanti e prova ripetibile su sei righe fittizie.",
+    "date": "2026-12-18",
+    "readTime": "11 min",
+    "category": "Operativo",
+    "tags": [
+      "abaco finiture PDF",
+      "AI documenti tecnici",
+      "verifica celle"
+    ],
+    "heroImage": "https://edilizia.io/blog/covers/abaco-finiture-pdf-ai-celle-verifica.webp",
+    "heroImageAlt": "Campioni di finitura e una tavola con una griglia su un banco di studio tecnico.",
+    "heroCaption": "Immagine illustrativa generata con IA.",
+    "relatedSlugs": [
+      "confrontare-revisioni-capitolato-ai",
+      "computo-metrico-ai-prezzari-controlli"
+    ],
+    "keyTakeaways": [
+      "Conserva pagina, riga, colonna e struttura prima di interpretare i codici.",
+      "Usa l’AI per proporre, senza riempire da sola le celle ambigue.",
+      "Controlla la relazione tra locale, superficie, finitura e fonte prima di esportare."
+    ],
+    "sections": sections(finishSchedule)
+  },
   {
     "slug": "segnalazioni-bim-bcf-ai-verifica",
     "title": "Segnalazioni BIM in BCF: come smistarle con l’AI senza chiuderle alla cieca",
