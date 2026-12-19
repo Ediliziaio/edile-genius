@@ -19,7 +19,35 @@ import bcfIssues from "../content/blog/segnalazioni-bim-bcf-ai-verifica.md?raw";
 
 import finishSchedule from "../content/blog/abaco-finiture-pdf-ai-celle-verifica.md?raw";
 
+import planScale from "../content/blog/scala-planimetria-pdf-ai-quote-verifica.md?raw";
+
 export const newSeoPosts: BlogPost[] = [
+  {
+    "slug": "scala-planimetria-pdf-ai-quote-verifica",
+    "title": "Scala di una planimetria PDF: come verificare le misure con l’AI",
+    "description": "Come verificare la scala di una planimetria PDF ridimensionata: due quote indipendenti, tre esportazioni di prova e un criterio per fermare l’AI.",
+    "date": "2026-12-19",
+    "readTime": "12 min",
+    "category": "Guide",
+    "tags": [
+      "scala planimetria PDF",
+      "misurare planimetria PDF",
+      "AI elaborati grafici"
+    ],
+    "heroImage": "https://edilizia.io/blog/covers/scala-planimetria-pdf-ai-quote-verifica.webp",
+    "heroImageAlt": "Compasso a punte su due copie sovrapposte di una pianta, con contorni di dimensione diversa.",
+    "heroCaption": "Immagine illustrativa generata con IA.",
+    "relatedSlugs": [
+      "confrontare-revisioni-capitolato-ai",
+      "computo-metrico-ai-prezzari-controlli"
+    ],
+    "keyTakeaways": [
+      "Distingui la quota stampata dalla scala effettiva della copia PDF.",
+      "Calibra con una quota nota e verifica su una seconda indipendente nella stessa vista.",
+      "Se i riferimenti non concordano, non esportare altre distanze come misure di progetto."
+    ],
+    "sections": sections(planScale)
+  },
   {
     "slug": "abaco-finiture-pdf-ai-celle-verifica",
     "title": "Abaco delle finiture in PDF: come estrarre e verificare le celle con l’AI",
