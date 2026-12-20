@@ -3,6 +3,13 @@ import Navbar from "@/components/sections/Navbar";
 import Footer from "@/components/sections/Footer";
 import { LEGAL_DOCS } from "@/data/legal";
 
+// Keep the contact address selectable as plain text without generating CDN links.
+function legalText(text: string) {
+  return text.split(/(info@edilizia\.io)/g).map((part, i) =>
+    part === "info@edilizia.io" ? <span key={i}>info<span>@</span>edilizia.io</span> : part
+  );
+}
+
 interface LegalPageProps {
   doc: keyof typeof LEGAL_DOCS;
 }
@@ -32,7 +39,7 @@ export default function LegalPage({ doc }: LegalPageProps) {
 
         {data.intro.map((p, i) => (
           <p key={`intro-${i}`} className="mb-5 text-[15px] leading-relaxed text-muted-foreground">
-            {p}
+            {legalText(p)}
           </p>
         ))}
 
@@ -42,7 +49,7 @@ export default function LegalPage({ doc }: LegalPageProps) {
               <h2 className="mb-3 text-lg font-bold text-foreground">{section.h}</h2>
               {section.body.map((p, i) => (
                 <p key={i} className="mb-3 text-[15px] leading-relaxed text-muted-foreground">
-                  {p}
+                  {legalText(p)}
                 </p>
               ))}
             </section>
