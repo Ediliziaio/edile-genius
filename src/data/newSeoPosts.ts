@@ -23,7 +23,36 @@ import planScale from "../content/blog/scala-planimetria-pdf-ai-quote-verifica.m
 
 import meetingMinutes from "../content/blog/verbale-riunione-cantiere-ai-decisioni.md?raw";
 
+import serialTags from "../content/blog/matricole-targhette-cantiere-ocr-ai-verifica.md?raw";
+
 export const newSeoPosts: BlogPost[] = [
+  {
+    "slug": "matricole-targhette-cantiere-ocr-ai-verifica",
+    "title": "Matricole dalle foto con l’IA: come verificare le targhette in cantiere",
+    "description": "Testo generato con IA. Leggi matricole e modelli con OCR senza scambiare due componenti. Prova con targhette fittizie, foto di contesto e controllo prima della consegna.",
+    "date": "2026-12-20",
+    "readTime": "12 min",
+    "category": "Operativo",
+    "tags": [
+      "OCR targhette cantiere",
+      "verifica matricole da foto",
+      "registro componenti installati"
+    ],
+    "heroImage": "https://edilizia.io/blog/covers/matricole-targhette-cantiere-ocr-ai-verifica.webp",
+    "heroImageAlt": "Due circolatori rossi in un locale tecnico, con la targhetta del primo in primo piano.",
+    "heroCaption": "Immagine illustrativa generata con IA; non documenta un impianto reale e non contiene matricole reali.",
+    "relatedSlugs": [
+      "ocr-ddt-cantiere-controlli",
+      "archiviare-foto-cantiere-ai",
+      "scala-planimetria-pdf-ai-quote-verifica"
+    ],
+    "keyTakeaways": [
+      "Abbina una foto di contesto a un dettaglio leggibile della targhetta.",
+      "Conserva modello, matricola grezza e posizione in campi separati.",
+      "Se la macchina o un carattere non sono verificabili, lascia la riga in sospeso."
+    ],
+    "sections": sections(serialTags)
+  },
   {
     "slug": "verbale-riunione-cantiere-ai-decisioni",
     "title": "Verbale di riunione di cantiere con IA: decisioni e punti aperti",

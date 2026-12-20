@@ -17,6 +17,7 @@ export const publicContentPaths = [
   "/blog/gestione-cantiere-digitale",
   "/blog/intelligenza-artificiale-serramenti",
   "/blog/marketing-digitale-imprese-edili",
+  "/blog/matricole-targhette-cantiere-ocr-ai-verifica",
   "/blog/ocr-ddt-cantiere-controlli",
   "/blog/preventivi-online-edilizia",
   "/blog/rapportini-cantiere-voce-ai",
