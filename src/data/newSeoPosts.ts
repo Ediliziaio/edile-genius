@@ -21,7 +21,35 @@ import finishSchedule from "../content/blog/abaco-finiture-pdf-ai-celle-verifica
 
 import planScale from "../content/blog/scala-planimetria-pdf-ai-quote-verifica.md?raw";
 
+import meetingMinutes from "../content/blog/verbale-riunione-cantiere-ai-decisioni.md?raw";
+
 export const newSeoPosts: BlogPost[] = [
+  {
+    "slug": "verbale-riunione-cantiere-ai-decisioni",
+    "title": "Verbale di riunione di cantiere con IA: decisioni e punti aperti",
+    "description": "Testo generato con IA. Prova con una trascrizione simulata: come distinguere decisioni, proposte e conferme in un verbale di cantiere senza inventare incarichi o date.",
+    "date": "2026-12-20",
+    "readTime": "12 min",
+    "category": "Guide",
+    "tags": [
+      "verbale riunione di cantiere con IA",
+      "verifica trascrizione",
+      "decisioni e punti aperti"
+    ],
+    "heroImage": "https://edilizia.io/blog/covers/verbale-riunione-cantiere-ai-decisioni.webp",
+    "heroImageAlt": "Una mano con guanto avvicina un telefono a un banco di cantiere, accanto a guanti da lavoro.",
+    "heroCaption": "Immagine illustrativa generata con IA; non documenta una riunione reale.",
+    "relatedSlugs": [
+      "segnalazioni-bim-bcf-ai-verifica",
+      "confrontare-revisioni-capitolato-ai"
+    ],
+    "keyTakeaways": [
+      "Separa le verifiche confermate dalle proposte di consegna.",
+      "Mantieni il riferimento alla frase e lascia non dichiarati i campi che la fonte non sostiene.",
+      "Conferma la bozza prima di trasformare una riga in un impegno operativo."
+    ],
+    "sections": sections(meetingMinutes)
+  },
   {
     "slug": "scala-planimetria-pdf-ai-quote-verifica",
     "title": "Scala di una planimetria PDF: come verificare le misure con l’AI",
