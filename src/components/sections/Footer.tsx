@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import logoWhite from "@/assets/logo-white.png";
 
@@ -35,6 +36,9 @@ const footerCols: { title: string; links: FooterLink[] }[] = [
 ];
 
 const Footer = () => {
+  // The CDN rewrites static mailto links to an unavailable /cdn-cgi/ endpoint.
+  const [email, setEmail] = useState("");
+  useEffect(() => setEmail("info@edilizia.io"), []);
   return (
     <footer className="bg-neutral-900 border-t border-neutral-800 pt-16 pb-10">
       <div className="max-w-6xl mx-auto px-6">
@@ -71,7 +75,7 @@ const Footer = () => {
           <div>
             <p className="font-mono text-xs uppercase tracking-wider text-neutral-500 mb-4">Contatti</p>
             <ul className="space-y-2">
-              <li><a href="mailto:info@edilizia.io" className="text-sm text-neutral-400 hover:text-primary transition-colors">info@edilizia.io</a></li>
+              <li><a href={email ? `mailto:${email}` : "/#cta-finale"} className="text-sm text-neutral-400 hover:text-primary transition-colors">{email || "Contatta il team"}</a></li>
               <li><a href="https://www.facebook.com/profile.php?id=61596669548715" target="_blank" rel="noopener noreferrer" className="text-sm text-neutral-300 hover:text-primary transition-colors">Edilizia.io su Facebook</a></li>
               <li><Link to="/#cta-finale" className="text-sm text-primary font-semibold hover:text-primary-dark transition-colors">Prenota la consulenza gratuita →</Link></li>
             </ul>
