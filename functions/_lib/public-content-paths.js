@@ -25,6 +25,7 @@ export const publicContentPaths = [
   "/blog/scala-planimetria-pdf-ai-quote-verifica",
   "/blog/segnalazioni-bim-bcf-ai-verifica",
   "/blog/sopralluoghi-virtuali-ai",
+  "/blog/verbale-riunione-cantiere-ai-decisioni",
   "/per-chi-e/artigiani-micro-imprese",
   "/per-chi-e/cartongessisti-finiture",
   "/per-chi-e/grandi-aziende-general-contractor",
