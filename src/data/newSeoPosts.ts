@@ -25,7 +25,37 @@ import meetingMinutes from "../content/blog/verbale-riunione-cantiere-ai-decisio
 
 import serialTags from "../content/blog/matricole-targhette-cantiere-ocr-ai-verifica.md?raw";
 
+import doorSchedulePlan from "../content/blog/abaco-porte-planimetria-aggiornata-ai-verifica.md?raw";
+
 export const newSeoPosts: BlogPost[] = [
+  {
+    "slug": "abaco-porte-planimetria-aggiornata-ai-verifica",
+    "title": "Abaco porte e planimetria aggiornata: come confrontarli con l’IA",
+    "description": "Testo generato con IA. Confronta l’abaco porte con la planimetria aggiornata: verifica le sigle nei due sensi, isola i duplicati e prova il metodo su sei porte fittizie.",
+    "date": "2026-12-21",
+    "readTime": "12 min",
+    "category": "Operativo",
+    "tags": [
+      "abaco porte planimetria",
+      "verifica sigle porte",
+      "IA disegni di cantiere"
+    ],
+    "heroImage": "https://edilizia.io/blog/covers/abaco-porte-planimetria-aggiornata-ai-verifica.webp",
+    "heroImageAlt": "Modellino bianco con tre vani porta, accanto a due piante e a un segno color terracotta.",
+    "heroCaption": "Immagine illustrativa generata con IA; non rappresenta una tavola tecnica reale.",
+    "relatedSlugs": [
+      "elenco-porte-da-ifc-verifica-ai",
+      "scala-planimetria-pdf-ai-quote-verifica",
+      "confrontare-revisioni-capitolato-ai"
+    ],
+    "summary": "Per confrontare l’abaco porte con una pianta aggiornata, abbina le singole porte per sigla, piano e posizione in documenti della stessa emissione. Usa l’IA per estrarre le evidenze e lascia aperti i duplicati o i codici senza riscontro.",
+    "keyTakeaways": [
+      "Confronta le singole porte, non i totali o il numero di tipi.",
+      "Abbina nei due sensi con sigla, piano e riferimento alla fonte.",
+      "Due candidati, una sigla illeggibile o una revisione incerta richiedono un controllo umano."
+    ],
+    sections: sections(doorSchedulePlan)
+  },
   {
     "slug": "matricole-targhette-cantiere-ocr-ai-verifica",
     "title": "Matricole dalle foto con l’IA: come verificare le targhette in cantiere",

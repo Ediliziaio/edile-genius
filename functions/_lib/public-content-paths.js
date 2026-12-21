@@ -1,6 +1,7 @@
 // Generated from public/sitemap.xml; do not edit manually.
 export const publicContentPaths = [
   "/blog/abaco-finiture-pdf-ai-celle-verifica",
+  "/blog/abaco-porte-planimetria-aggiornata-ai-verifica",
   "/blog/agente-vocale-ai-conferma-sopralluogo",
   "/blog/agenti-vocali-ai-edilizia",
   "/blog/ai-fotovoltaico-vendite",
