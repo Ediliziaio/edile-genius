@@ -31,7 +31,7 @@ export const newSeoPosts: BlogPost[] = [
   {
     "slug": "abaco-porte-planimetria-aggiornata-ai-verifica",
     "title": "Abaco porte e planimetria aggiornata: come confrontarli con l’IA",
-    "description": "Confronta l’abaco porte con la planimetria aggiornata: verifica le sigle nei due sensi, isola i duplicati e prova il metodo su sei porte fittizie.",
+    "description": "Testo generato con IA. Confronta l’abaco porte con la planimetria aggiornata: verifica le sigle nei due sensi, isola i duplicati e prova il metodo su sei porte fittizie.",
     "date": "2026-12-21",
     "readTime": "12 min",
     "category": "Operativo",
