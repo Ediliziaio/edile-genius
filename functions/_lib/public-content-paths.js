@@ -10,6 +10,7 @@ export const publicContentPaths = [
   "/blog/bonus-edilizi-ai-gestione",
   "/blog/call-center-ai-ristrutturazioni",
   "/blog/computo-metrico-ai-prezzari-controlli",
+  "/blog/computo-tinteggiatura-locali-planimetria-ai",
   "/blog/confrontare-offerte-fornitori-ai-edilizia",
   "/blog/confrontare-revisioni-capitolato-ai",
   "/blog/crm-edilizia-intelligenza-artificiale",

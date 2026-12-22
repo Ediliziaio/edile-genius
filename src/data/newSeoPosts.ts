@@ -27,7 +27,36 @@ import serialTags from "../content/blog/matricole-targhette-cantiere-ocr-ai-veri
 
 import doorSchedulePlan from "../content/blog/abaco-porte-planimetria-aggiornata-ai-verifica.md?raw";
 
+import paintCoverage from "../content/blog/computo-tinteggiatura-locali-planimetria-ai.md?raw";
+
 export const newSeoPosts: BlogPost[] = [
+  {
+    "slug": "computo-tinteggiatura-locali-planimetria-ai",
+    "title": "Computo metrico e planimetria: come trovare con l’IA i locali senza voce di tinteggiatura",
+    "description": "Testo generato con IA. Confronta computo, planimetria e capitolato per verificare le coppie locale-superficie, distinguere coperture cumulative ed esclusioni senza stimare quantità.",
+    "date": "2026-12-22",
+    "readTime": "12 min",
+    "category": "Operativo",
+    "tags": [
+      "computo metrico tinteggiatura",
+      "verifica locali planimetria IA",
+      "voci di computo mancanti"
+    ],
+    "heroImage": "https://edilizia.io/blog/covers/computo-tinteggiatura-locali-planimetria-ai.webp",
+    "heroImageAlt": "Campioni di pittura, rullo e planimetria sul banco di un interno da ristrutturare.",
+    "heroCaption": "Immagine illustrativa generata con IA; non documenta un cantiere reale.",
+    "relatedSlugs": [
+      "computo-metrico-ai-prezzari-controlli",
+      "abaco-finiture-pdf-ai-celle-verifica",
+      "scala-planimetria-pdf-ai-quote-verifica"
+    ],
+    "keyTakeaways": [
+      "Verifica l’ambito del capitolato per ogni coppia locale-superficie.",
+      "Mantieni le voci cumulative senza replicare quantità o importi.",
+      "Riconcilia le coperture prima del controllo delle quantità."
+    ],
+    "sections": sections(paintCoverage)
+  },
   {
     "slug": "abaco-porte-planimetria-aggiornata-ai-verifica",
     "title": "Abaco porte e planimetria aggiornata: come confrontarli con l’IA",
