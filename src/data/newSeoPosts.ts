@@ -29,7 +29,36 @@ import doorSchedulePlan from "../content/blog/abaco-porte-planimetria-aggiornata
 
 import paintCoverage from "../content/blog/computo-tinteggiatura-locali-planimetria-ai.md?raw";
 
+import sheetRequirements from "../content/blog/scheda-tecnica-capitolato-ai-verifica-prestazioni.md?raw";
+
 export const newSeoPosts: BlogPost[] = [
+  {
+    "slug": "scheda-tecnica-capitolato-ai-verifica-prestazioni",
+    "title": "AI in edilizia: confrontare la scheda tecnica di un prodotto con i requisiti del capitolato",
+    "description": "Testo generato con IA. Verifica requisiti, prestazioni dichiarate e variante offerta con una matrice di confronto: quattro criteri fittizi, NPD e dati conflittuali.",
+    "date": "2026-12-23",
+    "readTime": "12 min",
+    "category": "Operativo",
+    "tags": [
+      "AI verifica scheda tecnica capitolato",
+      "confronto dichiarazione prestazione",
+      "verifica prodotto edilizia"
+    ],
+    "heroImage": "https://edilizia.io/blog/covers/scheda-tecnica-capitolato-ai-verifica-prestazioni.webp",
+    "heroImageAlt": "Campione di pannello isolante e due schede tecniche su un banco di lavoro, con una mano che indica una riga.",
+    "heroCaption": "Immagine illustrativa generata con IA; non documenta prodotti, schede tecniche o verifiche reali.",
+    "relatedSlugs": [
+      "confrontare-revisioni-capitolato-ai",
+      "confrontare-offerte-fornitori-ai-edilizia",
+      "abaco-finiture-pdf-ai-celle-verifica"
+    ],
+    "keyTakeaways": [
+      "Collega il requisito alla prestazione dichiarata per la variante offerta, mantenendo le fonti separate.",
+      "Distingui difformità, NPD, informazione illeggibile e conflitto documentale.",
+      "Usa il confronto per preparare la verifica tecnica, non come approvazione automatica."
+    ],
+    "sections": sections(sheetRequirements)
+  },
   {
     "slug": "computo-tinteggiatura-locali-planimetria-ai",
     "title": "Computo metrico e planimetria: come trovare con l’IA i locali senza voce di tinteggiatura",
