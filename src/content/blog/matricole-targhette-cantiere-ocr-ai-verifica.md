@@ -1,6 +1,6 @@
 ## Parti dall’esemplare installato, non dalla foto più nitida
 
-*Testo generato con intelligenza artificiale. Le posizioni, le matricole e gli esiti della prova sono ipotetici.*
+*Le posizioni, le matricole e gli esiti della prova sono ipotetici.*
 
 Per leggere la matricola di un componente di cantiere con l’IA, abbina due immagini: una foto di contesto che identifica il componente installato e un dettaglio leggibile della sua targhetta. L’OCR propone il testo, ma non prova da quale macchina proviene e non deve completare un carattere incerto. Prima di inserire il dato nel registro di consegna, confronta insieme matricola, modello e posizione con le evidenze. Se manca il collegamento o un carattere non si vede, lascia la riga da verificare, anche se il software suggerisce una risposta con molta sicurezza.
 
