@@ -35,7 +35,7 @@ export const newSeoPosts: BlogPost[] = [
   {
     "slug": "scheda-tecnica-capitolato-ai-verifica-prestazioni",
     "title": "AI in edilizia: confrontare la scheda tecnica di un prodotto con i requisiti del capitolato",
-    "description": "Testo generato con IA. Verifica requisiti, prestazioni dichiarate e variante offerta con una matrice di confronto: quattro criteri fittizi, NPD e dati conflittuali.",
+    "description": "Verifica requisiti, prestazioni dichiarate e variante offerta con una matrice di confronto: quattro criteri fittizi, NPD e dati conflittuali.",
     "date": "2026-12-23",
     "readTime": "12 min",
     "category": "Operativo",
@@ -62,7 +62,7 @@ export const newSeoPosts: BlogPost[] = [
   {
     "slug": "computo-tinteggiatura-locali-planimetria-ai",
     "title": "Computo metrico e planimetria: come trovare con l’IA i locali senza voce di tinteggiatura",
-    "description": "Testo generato con IA. Confronta computo, planimetria e capitolato per verificare le coppie locale-superficie, distinguere coperture cumulative ed esclusioni senza stimare quantità.",
+    "description": "Confronta computo, planimetria e capitolato per verificare le coppie locale-superficie, distinguere coperture cumulative ed esclusioni senza stimare quantità.",
     "date": "2026-12-22",
     "readTime": "12 min",
     "category": "Operativo",
@@ -89,7 +89,7 @@ export const newSeoPosts: BlogPost[] = [
   {
     "slug": "abaco-porte-planimetria-aggiornata-ai-verifica",
     "title": "Abaco porte e planimetria aggiornata: come confrontarli con l’IA",
-    "description": "Testo generato con IA. Confronta l’abaco porte con la planimetria aggiornata: verifica le sigle nei due sensi, isola i duplicati e prova il metodo su sei porte fittizie.",
+    "description": "Confronta l’abaco porte con la planimetria aggiornata: verifica le sigle nei due sensi, isola i duplicati e prova il metodo su sei porte fittizie.",
     "date": "2026-12-21",
     "readTime": "12 min",
     "category": "Operativo",
@@ -117,7 +117,7 @@ export const newSeoPosts: BlogPost[] = [
   {
     "slug": "matricole-targhette-cantiere-ocr-ai-verifica",
     "title": "Matricole dalle foto con l’IA: come verificare le targhette in cantiere",
-    "description": "Testo generato con IA. Leggi matricole e modelli con OCR senza scambiare due componenti. Prova con targhette fittizie, foto di contesto e controllo prima della consegna.",
+    "description": "Leggi matricole e modelli con OCR senza scambiare due componenti. Prova con targhette fittizie, foto di contesto e controllo prima della consegna.",
     "date": "2026-12-20",
     "readTime": "12 min",
     "category": "Operativo",
@@ -144,7 +144,7 @@ export const newSeoPosts: BlogPost[] = [
   {
     "slug": "verbale-riunione-cantiere-ai-decisioni",
     "title": "Verbale di riunione di cantiere con IA: decisioni e punti aperti",
-    "description": "Testo generato con IA. Prova con una trascrizione simulata: come distinguere decisioni, proposte e conferme in un verbale di cantiere senza inventare incarichi o date.",
+    "description": "Prova con una trascrizione simulata: come distinguere decisioni, proposte e conferme in un verbale di cantiere senza inventare incarichi o date.",
     "date": "2026-12-20",
     "readTime": "12 min",
     "category": "Guide",

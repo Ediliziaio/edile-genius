@@ -1,6 +1,6 @@
 ## Come capire se abaco porte e tavola aggiornata coincidono
 
-Testo preparato con il supporto di strumenti di intelligenza artificiale. L'esempio e i codici di porta sono fittizi.
+L'esempio e i codici di porta sono fittizi.
 
 Per verificare se l’abaco porte coincide con una planimetria aggiornata, confronta le singole porte nei due sensi, non il totale delle righe. Parti da un abaco per singola occorrenza e da una tavola della stessa emissione. Per ogni sigla registra piano, posizione e riferimento al documento. Una porta è riconciliata solo quando ha una riga e un simbolo compatibili e senza alternative. L’IA può leggere e ordinare le evidenze; il confronto va fatto con regole verificabili e il tecnico decide come risolvere i casi aperti.
 
