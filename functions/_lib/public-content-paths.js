@@ -26,6 +26,7 @@ export const publicContentPaths = [
   "/blog/render-ai-ristrutturazione-foto-progetto",
   "/blog/ridurre-costi-operativi-impresa-edile",
   "/blog/scala-planimetria-pdf-ai-quote-verifica",
+  "/blog/scheda-tecnica-capitolato-ai-verifica-prestazioni",
   "/blog/segnalazioni-bim-bcf-ai-verifica",
   "/blog/sopralluoghi-virtuali-ai",
   "/blog/verbale-riunione-cantiere-ai-decisioni",
