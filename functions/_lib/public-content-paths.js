@@ -57,3 +57,16 @@ export const publicContentPaths = [
   "/servizi/render-ai",
   "/servizi/sicurezza-e-conformita-ai"
 ];
+export const publicPages = [
+  "/blog",
+  "/chi-siamo",
+  "/come-funziona",
+  "/cookie-policy",
+  "/edilizia-in-cloud",
+  "/garanzia",
+  "/per-chi-e",
+  "/privacy-policy",
+  "/servizi",
+  "/soluzioni",
+  "/termini-di-servizio"
+];

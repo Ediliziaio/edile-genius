@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { onRequest } from '../functions/[[path]].js';
-import { publicContentPaths } from '../functions/_lib/public-content-paths.js';
+import { publicContentPaths, publicPages } from '../functions/_lib/public-content-paths.js';
 
 const canonical = [...readFileSync('public/sitemap.xml', 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => new URL(match[1]).pathname).filter(path => /^\/(?:per-chi-e|blog|servizi)\/.+/.test(path));
 assert.deepEqual([...publicContentPaths].sort(), canonical.sort());
@@ -17,7 +17,14 @@ for (const pathname of publicContentPaths) {
     assert.equal(await onRequest({ request: new Request('https://edilizia.io' + pathname + suffix), next: () => original }), original, pathname + suffix);
   }
 }
-for (const path of ['/blog/does-not-exist', '/per-chi-e/does-not-exist', '/servizi/does-not-exist']) {
+assert.deepEqual(routes.include, ['/*']);
+for (const pathname of publicPages) {
+  for (const suffix of ['', '/', '.html']) {
+    const original = new Response('Published page', { status: 200 });
+    assert.equal(await onRequest({ request: new Request('https://edilizia.io' + pathname + suffix), next: () => original }), original, pathname + suffix);
+  }
+}
+for (const path of ['/does-not-exist', '/does-not-exist/', '/does/not/exist', '/offerta/does-not-exist', '/does-not-exist.html', '/blog/does-not-exist', '/per-chi-e/does-not-exist', '/servizi/does-not-exist']) {
   for (const method of ['GET', 'HEAD']) {
     const response = await onRequest({ request: new Request('https://edilizia.io' + path, { method }), next: () => { throw Error('Incorrect homepage fallback'); } });
     assert.equal(response.status, 404);
@@ -27,7 +34,11 @@ for (const path of ['/blog/does-not-exist', '/per-chi-e/does-not-exist', '/servi
     else { assert.match(body, /<h1>Questa pagina non è disponibile<\/h1>/); assert.ok(!body.includes('<script')); }
   }
 }
-for (const pathname of ['/', '/per-chi-e', '/blog', '/servizi', '/app/cantieri', '/superadmin', '/api/example', '/login', '/signup', '/reset-password', '/accetta-invito/token', '/s/token', '/offerta/render-ai', '/tariffe', '/assets/app.js']) {
+// A real static file passes, a missing one must not become the homepage.
+const robots = new Response('User-agent: *', { headers: { 'content-type': 'text/plain' } });
+assert.equal(await onRequest({ request: new Request('https://edilizia.io/llms.txt'), next: () => robots }), robots);
+assert.equal((await onRequest({ request: new Request('https://edilizia.io/wp-login.php'), next: () => new Response('home', { headers: { 'content-type': 'text/html; charset=utf-8' } }) })).status, 404);
+for (const pathname of ['/', '/index.html', '/grazie', '/forgot-password', '/accetta-invito', '/offerta-unica', '/per-chi-e', '/blog', '/servizi', '/app/cantieri', '/superadmin', '/api/example', '/login', '/signup', '/reset-password', '/accetta-invito/token', '/s/token', '/offerta/render-ai', '/tariffe', '/assets/app.js']) {
   const original = new Response('Existing handler', { status: 200 });
   assert.equal(await onRequest({ request: new Request('https://edilizia.io' + pathname), next: () => original }), original, pathname);
 }
