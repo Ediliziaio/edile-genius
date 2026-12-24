@@ -21,8 +21,11 @@ for (const path of broken) {
     if (method === "HEAD") assert.equal(await response.text(), "");
   }
 }
+// The public routing function covers every public page; the homepage, the
+// application and authentication never go through it.
+const publicPages = new Set(["/servizi", "/blog/esempio"]);
 for (const path of ["/assets/app-real.js", "/assets/style.css", "/assets/cover.webp", "/", "/servizi", "/blog/esempio", "/login", "/app/cantieri"]) {
-  assert.equal(invokesFunction(path), /^\/(?:blog|per-chi-e|servizi)\/.+/.test(path), path);
+  assert.equal(invokesFunction(path), publicPages.has(path), path);
   const original = new Response("Existing route", { status: 200 });
   assert.equal(await onRequest({ request: new Request(`https://edilizia.io${path}`), next: () => original }), original);
 }
