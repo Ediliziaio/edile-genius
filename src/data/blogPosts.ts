@@ -797,18 +797,16 @@ export const blogPosts: BlogPost[] = [
   // ─── ARTICOLO 11: MARKETING DIGITALE IMPRESE EDILI ─────────────────
   {
     slug: "marketing-digitale-imprese-edili",
-    summary: "Il marketing digitale per imprese edili si regge su tre pilastri: Google Ads per chi cerca ora (ROI 8x-15x), social per costruire fiducia (lead a €8-€25) e agente vocale AI per convertire i lead, che porta il tasso di conversione dal 12% al 34%. Un budget pubblicitario di €450-€2.100/mese genera 15-50 lead qualificati mensili, riempiendo i vuoti da €210.000 l'anno che colpiscono il 62% delle imprese dipendenti dal passaparola.",
+    summary: "Per capire quanto vale il digitale, separa chi ti ha raccomandato dal canale usato per contattarti. Confronta i costi per sopralluogo, preventivo e contratto firmato.",
     keyTakeaways: [
-      "Il 74% delle imprese edili italiane dipende dal passaparola per oltre l'80% del fatturato e il 62% subisce vuoti di 2-4 mesi l'anno, pari a circa €210.000 di mancato fatturato.",
-      "Google Ads intercetta chi ha già intenzione d'acquisto con un ROI di 8x-15x, mentre il costo per lead su Facebook per l'edilizia è di soli €8-€25 con campagne ben fatte.",
-      "L'agente vocale AI risponde in 0,8 secondi anche fuori orario e porta il tasso di conversione dei lead dal 12% al 34%, il pezzo che manca al 90% delle imprese.",
-      "Budget pubblicitario realistico: €450-€800/mese per una micro-impresa e €1.100-€2.100/mese per una piccola impresa, investendo il 3-5% del fatturato target in marketing.",
-      "Caso SolarPuglia (fotovoltaico): da 0 a 47 lead al mese con ROI 89x, 14 installazioni mensili e 2 tecnici assunti per gestire il carico di lavoro."
+      "Registra separatamente la prima segnalazione e il canale di contatto.",
+      "Confronta richieste nella stessa zona, per lo stesso servizio e con lo stesso tempo per decidere.",
+      "Usa il margine dei lavori firmati per valutare la spesa pubblicitaria."
     ],
-    title: "Marketing Digitale per Imprese Edili: Come Generare 40+ Lead al Mese Senza Porta a Porta",
-    description: "Il passaparola non basta più? Scopri la strategia di marketing digitale che genera 40+ lead qualificati al mese per imprese edili. Google, social, AI: guida pratica con budget, risultati reali e ROI misurato per serramentisti, ristrutturazioni e fotovoltaico.",
+    title: "Marketing digitale per imprese edili che lavorano col passaparola",
+    description: "Come capire se il sito porta nuovi lavori o aiuta chi ha già sentito parlare di te. Un esempio per distinguere segnalazioni e campagne.",
     date: "2025-08-10",
-    dateModified: "2025-08-20",
+    dateModified: "2026-12-25",
     readTime: "17 min",
     category: "Guide",
     tags: [
@@ -825,15 +823,9 @@ export const blogPosts: BlogPost[] = [
     heroImageAlt: "Smartphone con campagna marketing digitale per impresa edile, città italiana sullo sfondo",
     sections: [
       {
-        heading: "\"Lavoro solo col passaparola.\" È il mantra più pericoloso dell'edilizia italiana.",
-        content: "Lo sento dire ogni settimana: \"Non mi serve il marketing, lavoro solo con il passaparola.\"\n\nE lo rispetto. Il passaparola è il canale di acquisizione più potente che esista. Un cliente soddisfatto che ti raccomanda vale più di 100 sponsorizzate su Facebook.\n\nMa ecco il problema: **il passaparola non scala.** Non lo controlli. Non lo puoi aumentare a comando. Non lo puoi prevedere.\n\nQuando va bene, hai troppo lavoro e devi rifiutare cantieri. Quando va male, hai 3 mesi di vuoto e l'ansia di non farcela con le spese fisse.\n\nSuona familiare?\n\nIl **74% delle imprese edili italiane** dipende dal passaparola per più dell'80% del fatturato. E il **62% di queste** dichiara di avere \"periodi di vuoto\" di 2-4 mesi all'anno dove il lavoro scarseggia.\n\nFai il conto: 3 mesi di vuoto × fatturato medio mensile di €70.000 = **€210.000 di mancato fatturato**. Ogni anno.\n\nIl marketing digitale non sostituisce il passaparola. Lo integra. Ti dà un **flusso costante e prevedibile di richieste** che riempie i vuoti e ti permette di scegliere i lavori migliori — invece di accettare tutto quello che capita.",
-        stats: [
-          { label: "Imprese edili dipendenti dal passaparola", value: "74%" },
-          { label: "Con periodi di vuoto annuali", value: "62%" },
-          { label: "Mancato fatturato medio per vuoti", value: "€210.000" },
-          { label: "Lead medi mensili con marketing AI", value: "40+" }
-        ],
-        callout: "Un posatore di Modena dipendeva al 100% dal passaparola. A gennaio 2025 aveva zero lavori in programma per marzo. Ha attivato Google Ads + agente vocale AI a metà gennaio. A fine febbraio aveva 28 richieste qualificate e 6 cantieri confermati per marzo-aprile. Investimento: €1.200. Ritorno: €84.000 di lavori."
+        heading: "Se lavoro già con il passaparola, vale la pena investire nel digitale?",
+        content: "Sì, se sai quale passaggio vuoi migliorare. Un cliente riceve il tuo nome da un vicino, cerca su Google le foto dei lavori e ti scrive dal sito. Se attribuisci tutta la vendita al sito, rischi di pagare una campagna per raggiungere persone che ti conoscevano già. Se attribuisci tutto al vicino, perdi il ruolo delle foto nella scelta finale.\n\nAlla prima chiamata fai due domande. Come hai conosciuto la nostra impresa? Cosa ti ha convinto a contattarci oggi? Inserisci le risposte in due colonne diverse e collega ogni richiesta al preventivo corrispondente. Una seconda telefonata sullo stesso lavoro aggiorna la scheda esistente.\n\nEsempio ipotetico. Ricevi dodici richieste dal sito. Otto arrivano da segnalazioni personali, tre da un annuncio e una da una ricerca spontanea. Con 300 euro di pubblicità il costo per richiesta attribuita agli annunci è di 100 euro. Dividere per tutti e dodici i contatti darebbe 25 euro e farebbe sembrare la campagna quattro volte più efficiente.\n\nSe le segnalazioni sono già sufficienti ma molti clienti chiedono lavori fuori zona, chiarisci dove operi prima di aumentare la spesa. Se mancano lavori in un mese preciso, prova una campagna per un solo servizio e controlla quanti sopralluoghi diventano contratti.",
+        callout: "Per la prima verifica bastano servizio richiesto, comune, provenienza, canale di contatto, prossimo passo ed esito del preventivo."
       },
       {
         heading: "I 3 pilastri del marketing digitale per l'edilizia (senza buttare soldi)",

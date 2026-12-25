@@ -62,7 +62,7 @@ export const BLOG_SEO: Record<string, { title: string; description: string }> = 
   "marketing-digitale-imprese-edili": {
     title: "Marketing Digitale per Imprese Edili | Edilizia.io",
     description:
-      "Strategia di marketing digitale per imprese edili: Google, social e AI per generare lead qualificati ogni mese. Budget realistici e risultati misurati.",
+      "Lavori con il passaparola? Distingui i clienti segnalati da quelli arrivati con Google e calcola il costo delle richieste con un esempio pratico.",
   },
   "sopralluoghi-virtuali-ai": {
     title: "Sopralluoghi Virtuali con AI per l'Edilizia | Edilizia.io",
