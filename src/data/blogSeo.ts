@@ -5,6 +5,10 @@
  * descrizione ≤ 160, parola chiave all'inizio.
  */
 export const BLOG_SEO: Record<string, { title: string; description: string }> = {
+  "formule-computo-excel-verifica-ai": {
+    title: "Computo Excel: controllo formule e riferimenti con AI | Edilizia.io",
+    description: "Trova formule sovrascritte e riferimenti errati nel computo Excel con VAL.FORMULA, quattro righe fittizie e controlli sugli importi a corpo.",
+  },
   "gestionale-edilizia-cloud-ediliziaincloud": {
     title: "Gestionale per Imprese Edili in Cloud con AI | Edilizia.io",
     description:
