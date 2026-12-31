@@ -31,7 +31,51 @@ import paintCoverage from "../content/blog/computo-tinteggiatura-locali-planimet
 
 import sheetRequirements from "../content/blog/scheda-tecnica-capitolato-ai-verifica-prestazioni.md?raw";
 
+import excelFormulas from "../content/blog/formule-computo-excel-verifica-ai.md?raw";
+
 export const newSeoPosts: BlogPost[] = [
+  {
+    "slug": "formule-computo-excel-verifica-ai",
+    "title": "Un computo Excel con una formula sovrascritta: come individuarla con l’AI e verificarla",
+    "description": "Testo generato con IA. Controlla formule e riferimenti Excel nel computo metrico: quattro righe fittizie, anomalie di calcolo e importo a corpo da preservare.",
+    "date": "2026-12-31",
+    "readTime": "14 min",
+    "category": "Operativo",
+    "tags": [
+      "controllo formule Excel computo metrico",
+      "formula sovrascritta Excel",
+      "AI verifica preventivi"
+    ],
+    "heroImage": "https://edilizia.io/blog/covers/formule-computo-excel-verifica-ai.webp",
+    "heroImageAlt": "Un computer con un foglio di calcolo, un righello in scala e una planimetria su una scrivania tecnica.",
+    "heroCaption": "Immagine illustrativa generata con IA; non documenta un computo o un intervento reale.",
+    "relatedSlugs": [
+      "computo-metrico-ai-prezzari-controlli",
+      "confrontare-revisioni-capitolato-ai",
+      "computo-tinteggiatura-locali-planimetria-ai"
+    ],
+    "summary": "Per individuare una formula sovrascritta in un computo Excel, confronta tipo di cella, formula effettiva e regola attesa. VAL.FORMULA rileva le costanti, ma non i riferimenti sbagliati. L’AI può organizzare le anomalie e le evidenze senza correggere automaticamente il file.",
+    "keyTakeaways": [
+      "VAL.FORMULA distingue valori fissi da formule, non giudica la correttezza dei calcoli.",
+      "Separa importi a corpo autorizzati e riferimenti errati da sospetti di sovrascrittura.",
+      "Riconcilia ogni riga e poi i subtotali; nel caso fittizio la differenza è di 205 euro."
+    ],
+    "faqs": [
+      {
+        "question": "Come capisco se una formula Excel è stata sovrascritta?",
+        "answer": "Se una cella che avrebbe dovuto contenere una formula restituisce FALSO con VAL.FORMULA, verifica se contiene un valore fisso non autorizzato. Il confronto con la versione precedente e la regola del computo permette di confermare l’anomalia."
+      },
+      {
+        "question": "VAL.FORMULA rileva anche i riferimenti errati?",
+        "answer": "No. Una formula presente restituisce VERO anche se usa il prezzo o la quantità sbagliata. Usa TESTO.FORMULA o la barra delle formule e confronta i riferimenti con la regola attesa."
+      },
+      {
+        "question": "Posso usare un PDF o CSV per ricostruire le formule?",
+        "answer": "Puoi confrontare i valori esportati, ma non dimostrare la presenza o il contenuto della formula originale dalla sola visualizzazione dei risultati. Serve il file di lavoro o un estratto autorizzato delle formule."
+      }
+    ],
+    "sections": sections(excelFormulas)
+  },
   {
     "slug": "scheda-tecnica-capitolato-ai-verifica-prestazioni",
     "title": "AI in edilizia: confrontare la scheda tecnica di un prodotto con i requisiti del capitolato",
