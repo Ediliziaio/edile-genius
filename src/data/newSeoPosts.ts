@@ -33,7 +33,55 @@ import sheetRequirements from "../content/blog/scheda-tecnica-capitolato-ai-veri
 
 import excelFormulas from "../content/blog/formule-computo-excel-verifica-ai.md?raw";
 
+import schedulePdf from "../content/blog/cronoprogramma-cantiere-pdf-ai-dipendenze-verifica.md?raw";
+
 export const newSeoPosts: BlogPost[] = [
+  {
+    "slug": "cronoprogramma-cantiere-pdf-ai-dipendenze-verifica",
+    "title": "Cronoprogramma di cantiere in PDF: come estrarre attività e dipendenze con l’AI senza inventare date",
+    "description": "Testo generato con IA. Dal cronoprogramma PDF a una bozza verificabile: cinque attività fittizie, date esplicite o simulate, dipendenze e revisione.",
+    "date": "2027-01-02",
+    "readTime": "12 min",
+    "category": "Operativo",
+    "tags": [
+      "cronoprogramma cantiere AI",
+      "estrarre attività da PDF Gantt",
+      "verificare dipendenze cronoprogramma"
+    ],
+    "heroImage": "https://edilizia.io/blog/covers/cronoprogramma-cantiere-pdf-ai-dipendenze-verifica.webp",
+    "heroImageAlt": "Foglio di pianificazione dei lavori, righello e disegno tecnico su una scrivania di ufficio cantiere.",
+    "heroCaption": "Immagine illustrativa generata con IA; non documenta un cronoprogramma o un cantiere reale.",
+    "relatedSlugs": [
+      "verbale-riunione-cantiere-ai-decisioni",
+      "confrontare-revisioni-capitolato-ai",
+      "formule-computo-excel-verifica-ai"
+    ],
+    "summary": "Per estrarre un cronoprogramma PDF con l’AI, trascrivi ID, attività, durate e dipendenze con riferimenti alla fonte. Separa le date esplicite da quelle calcolate o mancanti e verifica le relazioni e il calendario prima di importare il piano.",
+    "keyTakeaways": [
+      "Una data scritta, una data calcolata e una data mancante devono restare distinte.",
+      "Due barre consecutive non dimostrano una dipendenza esplicita.",
+      "Convalida ogni campo e conserva le revisioni prima dell’importazione operativa."
+    ],
+    "faqs": [
+      {
+        "question": "L’AI può convertire un Gantt in PDF in un cronoprogramma modificabile?",
+        "answer": "Può preparare una bozza di estrazione, se il documento è leggibile. Occorre verificare identificativi, durate, relazioni, calendario e date, mantenendo distinti i campi non leggibili prima di importare."
+      },
+      {
+        "question": "Come tratto una data che non compare nel PDF?",
+        "answer": "Mantieni il campo della fonte assente o illeggibile. Se simuli una data attraverso vincoli e calendario espliciti, registrala separatamente come ipotesi e non come trascrizione."
+      },
+      {
+        "question": "Due attività successive nel diagramma sono sempre dipendenti?",
+        "answer": "No. La collocazione delle barre non prova una relazione formale. Conserva le dipendenze esplicite e segnala quelle ambigue da verificare."
+      },
+      {
+        "question": "Come verifico che il piano importato corrisponda al PDF?",
+        "answer": "Confronta attività, codici, date, durate, calendari e relazioni su una copia di prova; documenta le differenze e chiedi convalida al responsabile prima di un aggiornamento operativo."
+      }
+    ],
+    "sections": sections(schedulePdf)
+  },
   {
     "slug": "formule-computo-excel-verifica-ai",
     "title": "Un computo Excel con una formula sovrascritta: come individuarla con l’AI e verificarla",

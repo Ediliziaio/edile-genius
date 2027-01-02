@@ -5,6 +5,10 @@
  * descrizione ≤ 160, parola chiave all'inizio.
  */
 export const BLOG_SEO: Record<string, { title: string; description: string }> = {
+  "cronoprogramma-cantiere-pdf-ai-dipendenze-verifica": {
+    title: "Cronoprogramma PDF con AI: attività e date | Edilizia.io",
+    description: "Estrai attività e dipendenze da un cronoprogramma PDF: cinque righe fittizie, date lette o simulate e controlli prima dell’importazione.",
+  },
   "formule-computo-excel-verifica-ai": {
     title: "Computo Excel: controllo formule e riferimenti con AI | Edilizia.io",
     description: "Trova formule sovrascritte e riferimenti errati nel computo Excel con VAL.FORMULA, quattro righe fittizie e controlli sugli importi a corpo.",
